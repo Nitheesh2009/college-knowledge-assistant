@@ -2,6 +2,18 @@ import hmac
 import os
 
 import streamlit as st
+import subprocess
+import sys
+from pathlib import Path
+
+
+@st.cache_resource(show_spinner="Preparing documents...")
+def build_index():
+    if not Path("chroma_db").exists():
+        subprocess.run([sys.executable, "ingest.py"], check=True)
+
+
+build_index()
 
 from rag import ACCESS, ask
 
