@@ -100,3 +100,6 @@ Ragas faithfulness: 1.00 average, 5 of 5 questions answered.
 
 \- PDFs with selectable text only (no scans or Excel)
 
+
+## Live demo
+https://college-knowledge-assistant-rag.streamlit.app (login required)
