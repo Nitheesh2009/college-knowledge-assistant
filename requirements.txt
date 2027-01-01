@@ -1,0 +1,14 @@
+streamlit
+langchain
+langchain-chroma
+langchain-google-genai
+langchain-huggingface
+langchain-text-splitters
+sentence-transformers
+chromadb
+pypdf
+python-dotenv
+fpdf2
+
+ragas
+openai
